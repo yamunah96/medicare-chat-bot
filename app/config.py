@@ -1,1 +1,8 @@
-EURI_API_KEY="euri-eddb1090ce845c2ac6731ef84950bad40da155bf1219111d3a1eb9c1677cb2be"
+import os
+
+from dotenv import load_dotenv
+
+load_dotenv()
+
+# Set EURI_API_KEY in a local .env file (see .env.example) — never commit real keys.
+EURI_API_KEY = os.getenv("EURI_API_KEY")

@@ -5,4 +5,4 @@ faiss-cpu
 langchain
 euriai 
 langchain_community
-sentence-transformers
+sentence-transformerspython-dotenv
